@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes>
+
+    <vType id="carro" accel="1.0" decel="4.5" sigma="0.5" length="5" maxSpeed="25" />
+
+    
+
+    <route id="norte_sul" edges="norte_centro centro_sul" />
+    <route id="sul_norte" edges="sul_centro centro_norte" />
+
+    <route id="leste_oeste" edges="leste_centro centro_oeste" />
+    <route id="oeste_leste" edges="oeste_centro centro_leste" />
+
+    
+
+    <vehicle id="intenso_1" type="carro" route="norte_sul" depart="0.000" />
+    <vehicle id="intenso_2" type="carro" route="sul_norte" depart="0.250" />
+
+    <vehicle id="intenso_3" type="carro" route="leste_oeste" depart="0.500" />
+    <vehicle id="intenso_4" type="carro" route="oeste_leste" depart="0.750" />
+
+    <vehicle id="intenso_5" type="carro" route="norte_sul" depart="1.000" />
+    <vehicle id="intenso_6" type="carro" route="sul_norte" depart="1.250" />
+
+    <vehicle id="intenso_7" type="carro" route="leste_oeste" depart="1.500" />
+    <vehicle id="intenso_8" type="carro" route="oeste_leste" depart="1.750" />
+
+    <vehicle id="intenso_9" type="carro" route="norte_sul" depart="2.000" />
+    <vehicle id="intenso_10" type="carro" route="sul_norte" depart="2.250" />
+
+    <vehicle id="intenso_11" type="carro" route="leste_oeste" depart="2.500" />
+    <vehicle id="intenso_12" type="carro" route="oeste_leste" depart="2.750" />
+
+    <vehicle id="intenso_13" type="carro" route="norte_sul" depart="3.000" />
+    <vehicle id="intenso_14" type="carro" route="sul_norte" depart="3.250" />
+
+    <vehicle id="intenso_15" type="carro" route="leste_oeste" depart="3.500" />
+    <vehicle id="intenso_16" type="carro" route="oeste_leste" depart="3.750" />
+
+    <vehicle id="intenso_17" type="carro" route="norte_sul" depart="4.000" />
+    <vehicle id="intenso_18" type="carro" route="sul_norte" depart="4.250" />
+
+    <vehicle id="intenso_19" type="carro" route="leste_oeste" depart="4.500" />
+    <vehicle id="intenso_20" type="carro" route="oeste_leste" depart="4.750" />
+
+<vehicle id="intenso_21" type="carro" route="norte_sul" depart="5.000" />
+    <vehicle id="intenso_22" type="carro" route="sul_norte" depart="5.250" />
+
+    <vehicle id="intenso_23" type="carro" route="leste_oeste" depart="5.500" />
+    <vehicle id="intenso_24" type="carro" route="oeste_leste" depart="5.750" />
+
+    <vehicle id="intenso_25" type="carro" route="norte_sul" depart="6.000" />
+    <vehicle id="intenso_26" type="carro" route="sul_norte" depart="6.250" />
+
+    <vehicle id="intenso_27" type="carro" route="leste_oeste" depart="6.500" />
+    <vehicle id="intenso_28" type="carro" route="oeste_leste" depart="6.750" />
+
+    <vehicle id="intenso_29" type="carro" route="norte_sul" depart="7.000" />
+    <vehicle id="intenso_30" type="carro" route="sul_norte" depart="7.250" />
+
+    <vehicle id="intenso_31" type="carro" route="leste_oeste" depart="7.500" />
+    <vehicle id="intenso_32" type="carro" route="oeste_leste" depart="7.750" />
+
+    <vehicle id="intenso_33" type="carro" route="norte_sul" depart="8.000" />
+    <vehicle id="intenso_34" type="carro" route="sul_norte" depart="8.250" />
+
+    <vehicle id="intenso_35" type="carro" route="leste_oeste" depart="8.500" />
+    <vehicle id="intenso_36" type="carro" route="oeste_leste" depart="8.750" />
+
+    <vehicle id="intenso_37" type="carro" route="norte_sul" depart="9.000" />
+    <vehicle id="intenso_38" type="carro" route="sul_norte" depart="9.250" />
+
+    <vehicle id="intenso_39" type="carro" route="leste_oeste" depart="9.500" />
+    <vehicle id="intenso_40" type="carro" route="oeste_leste" depart="9.750" />
+
+<vehicle id="intenso_41" type="carro" route="norte_sul" depart="10.000" />
+    <vehicle id="intenso_42" type="carro" route="sul_norte" depart="10.250" />
+
+    <vehicle id="intenso_43" type="carro" route="leste_oeste" depart="10.500" />
+    <vehicle id="intenso_44" type="carro" route="oeste_leste" depart="10.750" />
+
+    <vehicle id="intenso_45" type="carro" route="norte_sul" depart="11.000" />
+    <vehicle id="intenso_46" type="carro" route="sul_norte" depart="11.250" />
+
+    <vehicle id="intenso_47" type="carro" route="leste_oeste" depart="11.500" />
+    <vehicle id="intenso_48" type="carro" route="oeste_leste" depart="11.750" />
+
+    <vehicle id="intenso_49" type="carro" route="norte_sul" depart="12.000" />
+    <vehicle id="intenso_50" type="carro" route="sul_norte" depart="12.250" />
+
+    <vehicle id="intenso_51" type="carro" route="leste_oeste" depart="12.500" />
+    <vehicle id="intenso_52" type="carro" route="oeste_leste" depart="12.750" />
+
+    <vehicle id="intenso_53" type="carro" route="norte_sul" depart="13.000" />
+    <vehicle id="intenso_54" type="carro" route="sul_norte" depart="13.250" />
+
+    <vehicle id="intenso_55" type="carro" route="leste_oeste" depart="13.500" />
+    <vehicle id="intenso_56" type="carro" route="oeste_leste" depart="13.750" />
+
+    <vehicle id="intenso_57" type="carro" route="norte_sul" depart="14.000" />
+    <vehicle id="intenso_58" type="carro" route="sul_norte" depart="14.250" />
+
+    <vehicle id="intenso_59" type="carro" route="leste_oeste" depart="14.500" />
+    <vehicle id="intenso_60" type="carro" route="oeste_leste" depart="14.750" />
+
+<vehicle id="intenso_61" type="carro" route="norte_sul" depart="15.000" />
+    <vehicle id="intenso_62" type="carro" route="sul_norte" depart="15.250" />
+
+    <vehicle id="intenso_63" type="carro" route="leste_oeste" depart="15.500" />
+    <vehicle id="intenso_64" type="carro" route="oeste_leste" depart="15.750" />
+
+    <vehicle id="intenso_65" type="carro" route="norte_sul" depart="16.000" />
+    <vehicle id="intenso_66" type="carro" route="sul_norte" depart="16.250" />
+
+    <vehicle id="intenso_67" type="carro" route="leste_oeste" depart="16.500" />
+    <vehicle id="intenso_68" type="carro" route="oeste_leste" depart="16.750" />
+
+    <vehicle id="intenso_69" type="carro" route="norte_sul" depart="17.000" />
+    <vehicle id="intenso_70" type="carro" route="sul_norte" depart="17.250" />
+
+    <vehicle id="intenso_71" type="carro" route="leste_oeste" depart="17.500" />
+    <vehicle id="intenso_72" type="carro" route="oeste_leste" depart="17.750" />
+
+    <vehicle id="intenso_73" type="carro" route="norte_sul" depart="18.000" />
+    <vehicle id="intenso_74" type="carro" route="sul_norte" depart="18.250" />
+
+    <vehicle id="intenso_75" type="carro" route="leste_oeste" depart="18.500" />
+    <vehicle id="intenso_76" type="carro" route="oeste_leste" depart="18.750" />
+
+    <vehicle id="intenso_77" type="carro" route="norte_sul" depart="19.000" />
+    <vehicle id="intenso_78" type="carro" route="sul_norte" depart="19.250" />
+
+    <vehicle id="intenso_79" type="carro" route="leste_oeste" depart="19.500" />
+    <vehicle id="intenso_80" type="carro" route="oeste_leste" depart="19.750" />
+
+</routes>

@@ -1,0 +1,4 @@
+cenario,experimento_id,veiculos_inseridos,veiculos_concluidos,veiculos_ativos,veiculos_restantes,inseridos_N_S,inseridos_S_N,inseridos_L_O,inseridos_O_L,concluidos_N_S,concluidos_S_N,concluidos_L_O,concluidos_O_L,espera_media_s,tempo_medio_viagem_s
+A_baixo,15,104,104,0,0,30,28,24,22,30,28,24,22,15.028846153846153,36.95192307692308
+B_medio,16,224,224,0,0,83,84,29,28,83,84,29,28,14.647321428571429,37.97767857142857
+C_alto,17,333,330,3,3,144,123,33,33,141,123,33,33,18.454545454545453,42.236363636363635

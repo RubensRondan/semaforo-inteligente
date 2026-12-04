@@ -1,0 +1,12 @@
+<edges>
+    <!-- VIA A (horizontal) -->
+    <edge id="A1" from="W" to="C" numLanes="1" speed="13.89" name="Via A"/>
+    <edge id="A2" from="C" to="E" numLanes="1" speed="13.89" name="Via A"/>
+    <edge id="A3" from="E" to="C" numLanes="1" speed="13.89" name="Via A"/>
+    <edge id="A4" from="C" to="W" numLanes="1" speed="13.89" name="Via A"/>
+    <!-- VIA B (vertical) -->
+    <edge id="B1" from="N" to="C" numLanes="1" speed="13.89" name="Via B"/>
+    <edge id="B2" from="C" to="S" numLanes="1" speed="13.89" name="Via B"/>
+    <edge id="B3" from="S" to="C" numLanes="1" speed="13.89" name="Via B"/>
+    <edge id="B4" from="C" to="N" numLanes="1" speed="13.89" name="Via B"/>
+</edges>

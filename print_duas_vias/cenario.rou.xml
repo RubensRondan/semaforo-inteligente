@@ -1,0 +1,16 @@
+<routes>
+    <!-- Carros da Via A em amarelo, da Via B em azul: no print dá para distinguir as vias -->
+    <vType id="carroA" color="255,200,0" guiShape="passenger" length="4.5" accel="2.6" decel="4.5"/>
+    <vType id="carroB" color="30,144,255" guiShape="passenger" length="4.5" accel="2.6" decel="4.5"/>
+
+    <route id="rA_leste"  edges="A1 A2"/>
+    <route id="rA_oeste"  edges="A3 A4"/>
+    <route id="rB_sul"    edges="B1 B2"/>
+    <route id="rB_norte"  edges="B3 B4"/>
+
+    <!-- probability = chance de entrar um carro por segundo (chegadas aleatórias, mais naturais) -->
+    <flow id="fA_leste" type="carroA" route="rA_leste" begin="0" end="3600" probability="0.15" departSpeed="max"/>
+    <flow id="fA_oeste" type="carroA" route="rA_oeste" begin="0" end="3600" probability="0.15" departSpeed="max"/>
+    <flow id="fB_sul"   type="carroB" route="rB_sul"   begin="0" end="3600" probability="0.15" departSpeed="max"/>
+    <flow id="fB_norte" type="carroB" route="rB_norte" begin="0" end="3600" probability="0.15" departSpeed="max"/>
+</routes>

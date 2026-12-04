@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes>
+
+    <vType id="carro" accel="1.0" decel="4.5" sigma="0.5" length="5" maxSpeed="25" />
+
+    
+
+    <route id="norte_sul" edges="norte_centro centro_sul" />
+    <route id="sul_norte" edges="sul_centro centro_norte" />
+
+    <route id="leste_oeste" edges="leste_centro centro_oeste" />
+    <route id="oeste_leste" edges="oeste_centro centro_leste" />
+
+    
+
+    <vehicle id="alto_norte_leste_1" type="carro" route="leste_oeste" depart="0.000" />
+    <vehicle id="alto_norte_leste_2" type="carro" route="sul_norte" depart="0.333" />
+
+    <vehicle id="alto_norte_leste_3" type="carro" route="oeste_leste" depart="0.667" />
+
+    <vehicle id="alto_norte_leste_4" type="carro" route="norte_sul" depart="1.000" />
+    <vehicle id="alto_norte_leste_5" type="carro" route="norte_sul" depart="1.333" />
+    <vehicle id="alto_norte_leste_6" type="carro" route="norte_sul" depart="1.667" />
+    <vehicle id="alto_norte_leste_7" type="carro" route="oeste_leste" depart="2.000" />
+
+    <vehicle id="alto_norte_leste_8" type="carro" route="oeste_leste" depart="2.333" />
+
+    <vehicle id="alto_norte_leste_9" type="carro" route="leste_oeste" depart="2.667" />
+    <vehicle id="alto_norte_leste_10" type="carro" route="norte_sul" depart="3.000" />
+    <vehicle id="alto_norte_leste_11" type="carro" route="norte_sul" depart="3.333" />
+    <vehicle id="alto_norte_leste_12" type="carro" route="leste_oeste" depart="3.667" />
+    <vehicle id="alto_norte_leste_13" type="carro" route="leste_oeste" depart="4.000" />
+    <vehicle id="alto_norte_leste_14" type="carro" route="leste_oeste" depart="4.333" />
+    <vehicle id="alto_norte_leste_15" type="carro" route="leste_oeste" depart="4.667" />
+    <vehicle id="alto_norte_leste_16" type="carro" route="leste_oeste" depart="5.000" />
+    <vehicle id="alto_norte_leste_17" type="carro" route="norte_sul" depart="5.333" />
+    <vehicle id="alto_norte_leste_18" type="carro" route="sul_norte" depart="5.667" />
+
+    <vehicle id="alto_norte_leste_19" type="carro" route="leste_oeste" depart="6.000" />
+    <vehicle id="alto_norte_leste_20" type="carro" route="norte_sul" depart="6.333" />
+    <vehicle id="alto_norte_leste_21" type="carro" route="sul_norte" depart="6.667" />
+
+    <vehicle id="alto_norte_leste_22" type="carro" route="norte_sul" depart="7.000" />
+    <vehicle id="alto_norte_leste_23" type="carro" route="oeste_leste" depart="7.333" />
+
+    <vehicle id="alto_norte_leste_24" type="carro" route="sul_norte" depart="7.667" />
+
+    <vehicle id="alto_norte_leste_25" type="carro" route="leste_oeste" depart="8.000" />
+    <vehicle id="alto_norte_leste_26" type="carro" route="sul_norte" depart="8.333" />
+
+    <vehicle id="alto_norte_leste_27" type="carro" route="norte_sul" depart="8.667" />
+    <vehicle id="alto_norte_leste_28" type="carro" route="leste_oeste" depart="9.000" />
+    <vehicle id="alto_norte_leste_29" type="carro" route="sul_norte" depart="9.333" />
+
+    <vehicle id="alto_norte_leste_30" type="carro" route="oeste_leste" depart="9.667" />
+
+<vehicle id="alto_norte_leste_31" type="carro" route="norte_sul" depart="10.000" />
+    <vehicle id="alto_norte_leste_32" type="carro" route="sul_norte" depart="10.333" />
+
+    <vehicle id="alto_norte_leste_33" type="carro" route="leste_oeste" depart="10.667" />
+    <vehicle id="alto_norte_leste_34" type="carro" route="sul_norte" depart="11.000" />
+
+    <vehicle id="alto_norte_leste_35" type="carro" route="leste_oeste" depart="11.333" />
+    <vehicle id="alto_norte_leste_36" type="carro" route="norte_sul" depart="11.667" />
+    <vehicle id="alto_norte_leste_37" type="carro" route="leste_oeste" depart="12.000" />
+    <vehicle id="alto_norte_leste_38" type="carro" route="leste_oeste" depart="12.333" />
+    <vehicle id="alto_norte_leste_39" type="carro" route="leste_oeste" depart="12.667" />
+    <vehicle id="alto_norte_leste_40" type="carro" route="oeste_leste" depart="13.000" />
+
+    <vehicle id="alto_norte_leste_41" type="carro" route="norte_sul" depart="13.333" />
+    <vehicle id="alto_norte_leste_42" type="carro" route="leste_oeste" depart="13.667" />
+    <vehicle id="alto_norte_leste_43" type="carro" route="oeste_leste" depart="14.000" />
+
+    <vehicle id="alto_norte_leste_44" type="carro" route="norte_sul" depart="14.333" />
+    <vehicle id="alto_norte_leste_45" type="carro" route="sul_norte" depart="14.667" />
+
+    <vehicle id="alto_norte_leste_46" type="carro" route="leste_oeste" depart="15.000" />
+    <vehicle id="alto_norte_leste_47" type="carro" route="norte_sul" depart="15.333" />
+    <vehicle id="alto_norte_leste_48" type="carro" route="leste_oeste" depart="15.667" />
+    <vehicle id="alto_norte_leste_49" type="carro" route="oeste_leste" depart="16.000" />
+
+    <vehicle id="alto_norte_leste_50" type="carro" route="leste_oeste" depart="16.333" />
+    <vehicle id="alto_norte_leste_51" type="carro" route="norte_sul" depart="16.667" />
+    <vehicle id="alto_norte_leste_52" type="carro" route="oeste_leste" depart="17.000" />
+
+    <vehicle id="alto_norte_leste_53" type="carro" route="norte_sul" depart="17.333" />
+    <vehicle id="alto_norte_leste_54" type="carro" route="norte_sul" depart="17.667" />
+    <vehicle id="alto_norte_leste_55" type="carro" route="norte_sul" depart="18.000" />
+    <vehicle id="alto_norte_leste_56" type="carro" route="norte_sul" depart="18.333" />
+    <vehicle id="alto_norte_leste_57" type="carro" route="leste_oeste" depart="18.667" />
+    <vehicle id="alto_norte_leste_58" type="carro" route="norte_sul" depart="19.000" />
+    <vehicle id="alto_norte_leste_59" type="carro" route="norte_sul" depart="19.333" />
+    <vehicle id="alto_norte_leste_60" type="carro" route="leste_oeste" depart="19.667" />
+    </routes>

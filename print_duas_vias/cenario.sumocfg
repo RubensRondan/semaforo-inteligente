@@ -1,0 +1,14 @@
+<configuration>
+    <input>
+        <net-file value="cenario.net.xml"/>
+        <route-files value="cenario.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+    <gui_only>
+        <start value="true"/>
+        <delay value="100"/>
+    </gui_only>
+</configuration>

@@ -17,3 +17,19 @@ dados_treinamento.csv
 
 # Configurações locais
 *.log
+# Modelos de machine learning gerados
+*.joblib
+
+# Bancos de dados locais e backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups de arquivos
+*backup*
+
+# Arquivos temporários
+*.tmp
+*.bak
+# Firmware com credenciais locais
+tc4_wifi/

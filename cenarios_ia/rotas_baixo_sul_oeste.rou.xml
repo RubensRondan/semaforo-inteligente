@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes>
+
+    <vType id="carro" accel="1.0" decel="4.5" sigma="0.5" length="5" maxSpeed="25" />
+
+    
+
+    <route id="norte_sul" edges="norte_centro centro_sul" />
+    <route id="sul_norte" edges="sul_centro centro_norte" />
+
+    <route id="leste_oeste" edges="leste_centro centro_oeste" />
+    <route id="oeste_leste" edges="oeste_centro centro_leste" />
+
+    
+
+    <vehicle id="baixo_sul_oeste_1" type="carro" route="oeste_leste" depart="0.000" />
+
+    <vehicle id="baixo_sul_oeste_2" type="carro" route="sul_norte" depart="1.000" />
+
+    <vehicle id="baixo_sul_oeste_3" type="carro" route="oeste_leste" depart="2.000" />
+
+    <vehicle id="baixo_sul_oeste_4" type="carro" route="sul_norte" depart="3.000" />
+
+    <vehicle id="baixo_sul_oeste_5" type="carro" route="sul_norte" depart="4.000" />
+
+    <vehicle id="baixo_sul_oeste_6" type="carro" route="oeste_leste" depart="5.000" />
+
+    <vehicle id="baixo_sul_oeste_7" type="carro" route="oeste_leste" depart="6.000" />
+
+    <vehicle id="baixo_sul_oeste_8" type="carro" route="oeste_leste" depart="7.000" />
+
+<vehicle id="baixo_sul_oeste_9" type="carro" route="sul_norte" depart="8.000" />
+
+    <vehicle id="baixo_sul_oeste_10" type="carro" route="leste_oeste" depart="9.000" />
+    <vehicle id="baixo_sul_oeste_11" type="carro" route="oeste_leste" depart="10.000" />
+
+    <vehicle id="baixo_sul_oeste_12" type="carro" route="leste_oeste" depart="11.000" />
+    <vehicle id="baixo_sul_oeste_13" type="carro" route="norte_sul" depart="12.000" />
+    <vehicle id="baixo_sul_oeste_14" type="carro" route="leste_oeste" depart="13.000" />
+    <vehicle id="baixo_sul_oeste_15" type="carro" route="norte_sul" depart="14.000" />
+    <vehicle id="baixo_sul_oeste_16" type="carro" route="oeste_leste" depart="15.000" />
+
+    <vehicle id="baixo_sul_oeste_17" type="carro" route="sul_norte" depart="16.000" />
+
+    <vehicle id="baixo_sul_oeste_18" type="carro" route="sul_norte" depart="17.000" />
+
+    <vehicle id="baixo_sul_oeste_19" type="carro" route="norte_sul" depart="18.000" />
+    <vehicle id="baixo_sul_oeste_20" type="carro" route="sul_norte" depart="19.000" />
+
+    </routes>

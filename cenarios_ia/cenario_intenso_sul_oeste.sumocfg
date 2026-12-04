@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<configuration>
+
+    <input>
+        <net-file value="../mapa.net.xml" />
+        <route-files value="rotas_intenso_sul_oeste.rou.xml" />
+    </input>
+
+    <time>
+        <begin value="0" />
+        <end value="600" />
+    </time>
+
+</configuration>

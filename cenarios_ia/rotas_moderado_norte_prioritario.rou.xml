@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes>
+
+    <vType id="carro" accel="1.0" decel="4.5" sigma="0.5" length="5" maxSpeed="25" />
+
+    
+
+    <route id="norte_sul" edges="norte_centro centro_sul" />
+    <route id="sul_norte" edges="sul_centro centro_norte" />
+
+    <route id="leste_oeste" edges="leste_centro centro_oeste" />
+    <route id="oeste_leste" edges="oeste_centro centro_leste" />
+
+    
+
+    <vehicle id="moderado_norte_prioritario_1" type="carro" route="norte_sul" depart="0.000" />
+    <vehicle id="moderado_norte_prioritario_2" type="carro" route="norte_sul" depart="0.500" />
+    <vehicle id="moderado_norte_prioritario_3" type="carro" route="norte_sul" depart="1.000" />
+    <vehicle id="moderado_norte_prioritario_4" type="carro" route="oeste_leste" depart="1.500" />
+
+    <vehicle id="moderado_norte_prioritario_5" type="carro" route="sul_norte" depart="2.000" />
+
+    <vehicle id="moderado_norte_prioritario_6" type="carro" route="sul_norte" depart="2.500" />
+
+    <vehicle id="moderado_norte_prioritario_7" type="carro" route="leste_oeste" depart="3.000" />
+    <vehicle id="moderado_norte_prioritario_8" type="carro" route="norte_sul" depart="3.500" />
+    <vehicle id="moderado_norte_prioritario_9" type="carro" route="norte_sul" depart="4.000" />
+    <vehicle id="moderado_norte_prioritario_10" type="carro" route="leste_oeste" depart="4.500" />
+    <vehicle id="moderado_norte_prioritario_11" type="carro" route="norte_sul" depart="5.000" />
+    <vehicle id="moderado_norte_prioritario_12" type="carro" route="leste_oeste" depart="5.500" />
+    <vehicle id="moderado_norte_prioritario_13" type="carro" route="sul_norte" depart="6.000" />
+
+    <vehicle id="moderado_norte_prioritario_14" type="carro" route="norte_sul" depart="6.500" />
+    <vehicle id="moderado_norte_prioritario_15" type="carro" route="norte_sul" depart="7.000" />
+    <vehicle id="moderado_norte_prioritario_16" type="carro" route="oeste_leste" depart="7.500" />
+
+    <vehicle id="moderado_norte_prioritario_17" type="carro" route="oeste_leste" depart="8.000" />
+
+    <vehicle id="moderado_norte_prioritario_18" type="carro" route="sul_norte" depart="8.500" />
+
+    <vehicle id="moderado_norte_prioritario_19" type="carro" route="norte_sul" depart="9.000" />
+    <vehicle id="moderado_norte_prioritario_20" type="carro" route="sul_norte" depart="9.500" />
+
+    <vehicle id="moderado_norte_prioritario_21" type="carro" route="norte_sul" depart="10.000" />
+    <vehicle id="moderado_norte_prioritario_22" type="carro" route="leste_oeste" depart="10.500" />
+    <vehicle id="moderado_norte_prioritario_23" type="carro" route="oeste_leste" depart="11.000" />
+
+    <vehicle id="moderado_norte_prioritario_24" type="carro" route="leste_oeste" depart="11.500" />
+    <vehicle id="moderado_norte_prioritario_25" type="carro" route="norte_sul" depart="12.000" />
+    <vehicle id="moderado_norte_prioritario_26" type="carro" route="norte_sul" depart="12.500" />
+    <vehicle id="moderado_norte_prioritario_27" type="carro" route="oeste_leste" depart="13.000" />
+
+<vehicle id="moderado_norte_prioritario_28" type="carro" route="leste_oeste" depart="13.500" />
+    <vehicle id="moderado_norte_prioritario_29" type="carro" route="norte_sul" depart="14.000" />
+    <vehicle id="moderado_norte_prioritario_30" type="carro" route="norte_sul" depart="14.500" />
+    <vehicle id="moderado_norte_prioritario_31" type="carro" route="oeste_leste" depart="15.000" />
+
+    <vehicle id="moderado_norte_prioritario_32" type="carro" route="sul_norte" depart="15.500" />
+
+    <vehicle id="moderado_norte_prioritario_33" type="carro" route="norte_sul" depart="16.000" />
+    <vehicle id="moderado_norte_prioritario_34" type="carro" route="norte_sul" depart="16.500" />
+    <vehicle id="moderado_norte_prioritario_35" type="carro" route="norte_sul" depart="17.000" />
+    <vehicle id="moderado_norte_prioritario_36" type="carro" route="norte_sul" depart="17.500" />
+    <vehicle id="moderado_norte_prioritario_37" type="carro" route="norte_sul" depart="18.000" />
+    <vehicle id="moderado_norte_prioritario_38" type="carro" route="norte_sul" depart="18.500" />
+    <vehicle id="moderado_norte_prioritario_39" type="carro" route="norte_sul" depart="19.000" />
+    <vehicle id="moderado_norte_prioritario_40" type="carro" route="norte_sul" depart="19.500" />
+    </routes>
