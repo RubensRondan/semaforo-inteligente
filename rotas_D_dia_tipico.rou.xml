@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes>
+    <vType id="carro" accel="1.0" decel="4.5" sigma="0.5" length="5.0" maxSpeed="25.0" />
+    <route id="norte_sul" edges="norte_centro centro_sul" />
+    <route id="sul_norte" edges="sul_centro centro_norte" />
+    <route id="leste_oeste" edges="leste_centro centro_oeste" />
+    <route id="oeste_leste" edges="oeste_centro centro_leste" />
+    <flow id="D_norte_sul_intervalo_01" type="carro" route="norte_sul" begin="0" end="600" period="exp(0.1944444444)" />
+    <flow id="D_sul_norte_intervalo_01" type="carro" route="sul_norte" begin="0" end="600" period="exp(0.1944444444)" />
+    <flow id="D_leste_oeste_intervalo_01" type="carro" route="leste_oeste" begin="0" end="600" period="exp(0.0416666667)" />
+    <flow id="D_oeste_leste_intervalo_01" type="carro" route="oeste_leste" begin="0" end="600" period="exp(0.0416666667)" />
+    <flow id="D_norte_sul_intervalo_02" type="carro" route="norte_sul" begin="600" end="1200" period="exp(0.1944444444)" />
+    <flow id="D_sul_norte_intervalo_02" type="carro" route="sul_norte" begin="600" end="1200" period="exp(0.1944444444)" />
+    <flow id="D_leste_oeste_intervalo_02" type="carro" route="leste_oeste" begin="600" end="1200" period="exp(0.0416666667)" />
+    <flow id="D_oeste_leste_intervalo_02" type="carro" route="oeste_leste" begin="600" end="1200" period="exp(0.0416666667)" />
+    <flow id="D_norte_sul_intervalo_03" type="carro" route="norte_sul" begin="1200" end="1800" period="exp(0.1944444444)" />
+    <flow id="D_sul_norte_intervalo_03" type="carro" route="sul_norte" begin="1200" end="1800" period="exp(0.1944444444)" />
+    <flow id="D_leste_oeste_intervalo_03" type="carro" route="leste_oeste" begin="1200" end="1800" period="exp(0.0416666667)" />
+    <flow id="D_oeste_leste_intervalo_03" type="carro" route="oeste_leste" begin="1200" end="1800" period="exp(0.0416666667)" />
+    <flow id="D_norte_sul_intervalo_04" type="carro" route="norte_sul" begin="1800" end="2400" period="exp(0.1111111111)" />
+    <flow id="D_sul_norte_intervalo_04" type="carro" route="sul_norte" begin="1800" end="2400" period="exp(0.1111111111)" />
+    <flow id="D_leste_oeste_intervalo_04" type="carro" route="leste_oeste" begin="1800" end="2400" period="exp(0.0555555556)" />
+    <flow id="D_oeste_leste_intervalo_04" type="carro" route="oeste_leste" begin="1800" end="2400" period="exp(0.0555555556)" />
+    <flow id="D_norte_sul_intervalo_05" type="carro" route="norte_sul" begin="2400" end="3000" period="exp(0.1111111111)" />
+    <flow id="D_sul_norte_intervalo_05" type="carro" route="sul_norte" begin="2400" end="3000" period="exp(0.1111111111)" />
+    <flow id="D_leste_oeste_intervalo_05" type="carro" route="leste_oeste" begin="2400" end="3000" period="exp(0.0555555556)" />
+    <flow id="D_oeste_leste_intervalo_05" type="carro" route="oeste_leste" begin="2400" end="3000" period="exp(0.0555555556)" />
+    <flow id="D_norte_sul_intervalo_06" type="carro" route="norte_sul" begin="3000" end="3600" period="exp(0.1111111111)" />
+    <flow id="D_sul_norte_intervalo_06" type="carro" route="sul_norte" begin="3000" end="3600" period="exp(0.1111111111)" />
+    <flow id="D_leste_oeste_intervalo_06" type="carro" route="leste_oeste" begin="3000" end="3600" period="exp(0.0555555556)" />
+    <flow id="D_oeste_leste_intervalo_06" type="carro" route="oeste_leste" begin="3000" end="3600" period="exp(0.0555555556)" />
+    <flow id="D_norte_sul_intervalo_07" type="carro" route="norte_sul" begin="3600" end="4200" period="exp(0.0416666667)" />
+    <flow id="D_sul_norte_intervalo_07" type="carro" route="sul_norte" begin="3600" end="4200" period="exp(0.0416666667)" />
+    <flow id="D_leste_oeste_intervalo_07" type="carro" route="leste_oeste" begin="3600" end="4200" period="exp(0.0694444444)" />
+    <flow id="D_oeste_leste_intervalo_07" type="carro" route="oeste_leste" begin="3600" end="4200" period="exp(0.0694444444)" />
+    <flow id="D_norte_sul_intervalo_08" type="carro" route="norte_sul" begin="4200" end="4800" period="exp(0.0416666667)" />
+    <flow id="D_sul_norte_intervalo_08" type="carro" route="sul_norte" begin="4200" end="4800" period="exp(0.0416666667)" />
+    <flow id="D_leste_oeste_intervalo_08" type="carro" route="leste_oeste" begin="4200" end="4800" period="exp(0.0694444444)" />
+    <flow id="D_oeste_leste_intervalo_08" type="carro" route="oeste_leste" begin="4200" end="4800" period="exp(0.0694444444)" />
+    <flow id="D_norte_sul_intervalo_09" type="carro" route="norte_sul" begin="4800" end="5400" period="exp(0.0416666667)" />
+    <flow id="D_sul_norte_intervalo_09" type="carro" route="sul_norte" begin="4800" end="5400" period="exp(0.0416666667)" />
+    <flow id="D_leste_oeste_intervalo_09" type="carro" route="leste_oeste" begin="4800" end="5400" period="exp(0.0694444444)" />
+    <flow id="D_oeste_leste_intervalo_09" type="carro" route="oeste_leste" begin="4800" end="5400" period="exp(0.0694444444)" />
+</routes>

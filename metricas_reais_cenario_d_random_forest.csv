@@ -1,0 +1,8 @@
+﻿timestamp_execucao,tempo_final_s,veiculos_inseridos,veiculos_chegaram,veiculos_pendentes,espera_total_s,espera_media_real_s,fila_media_veiculos,tempo_viagem_medio_s,veiculos_com_tempo_viagem_medido,cenario,controlador,semente,modelo,decisoes_random_forest,tempos_verdes_candidatos
+2026-12-04T15:18:53,5400.0,1858,1854,4,22031.0,11.8574,4.0798,42.4051,1854,D_dia_tipico,RandomForest,42,modelo_ia_otimizador.joblib,77,"10,20,30,42"
+2026-12-04T15:22:36,5400.0,1838,1833,5,23598.0,12.839,4.37,43.5565,1833,D_dia_tipico,RandomForest,101,modelo_ia_otimizador.joblib,73,"10,20,30,42"
+2026-12-04T15:23:44,5400.0,1829,1820,9,23349.0,12.766,4.3239,43.6418,1820,D_dia_tipico,RandomForest,202,modelo_ia_otimizador.joblib,74,"10,20,30,42"
+2026-12-04T15:24:56,5400.0,1817,1814,3,22541.0,12.4056,4.1743,43.134,1814,D_dia_tipico,RandomForest,303,modelo_ia_otimizador.joblib,77,"10,20,30,42"
+2026-12-04T15:26:07,5400.0,1800,1786,14,22527.0,12.515,4.1717,43.2329,1786,D_dia_tipico,RandomForest,404,modelo_ia_otimizador.joblib,76,"10,20,30,42"
+2026-12-04T15:27:20,5400.0,1881,1871,10,23211.0,12.3397,4.2983,42.961,1871,D_dia_tipico,RandomForest,505,modelo_ia_otimizador.joblib,71,"10,20,30,42"
+2026-12-06T15:05:17,5400.0,1858,1854,4,22031.0,11.8574,4.0798,42.4051,1854,D_dia_tipico,RandomForest,42,modelo_ia_otimizador.joblib,77,"10,20,30,42"

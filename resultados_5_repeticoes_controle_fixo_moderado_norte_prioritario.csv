@@ -1,0 +1,6 @@
+﻿cenario,semente,controle,verde_norte_leste_s,verde_sul_oeste_s,veiculos_declarados_no_arquivo_rotas,veiculos_inseridos,veiculos_chegaram,espera_total_s,espera_media_real_s,tempo_final_s,aplicacoes_de_fase,simulacao_valida
+moderado_norte_prioritario,101,fixo,42,42,40,40,40,690.0,17.25,200.0,5,True
+moderado_norte_prioritario,202,fixo,42,42,40,40,40,629.0,15.725,200.0,5,True
+moderado_norte_prioritario,303,fixo,42,42,40,40,40,618.0,15.45,200.0,5,True
+moderado_norte_prioritario,404,fixo,42,42,40,40,40,669.0,16.725,200.0,5,True
+moderado_norte_prioritario,505,fixo,42,42,40,40,40,619.0,15.475,199.0,5,True

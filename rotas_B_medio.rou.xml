@@ -1,19 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
-
-    <!-- Tipo de veiculo preservado do projeto original -->
-    <vType id="carro" accel="1.0" decel="4.5" sigma="0.5" length="5" maxSpeed="25"/>
-
-    <!-- Rotas do cruzamento -->
-    <route id="N_S" edges="norte_centro centro_sul"/>
-    <route id="S_N" edges="sul_centro centro_norte"/>
-    <route id="L_O" edges="leste_centro centro_oeste"/>
-    <route id="O_L" edges="oeste_centro centro_leste"/>
-
-    <!-- Fluxos estocasticos de veiculos -->
-    <flow id="f_N_S" type="carro" route="N_S" begin="0" end="600" probability="0.111111" departLane="best" departSpeed="max"/>
-    <flow id="f_S_N" type="carro" route="S_N" begin="0" end="600" probability="0.111111" departLane="best" departSpeed="max"/>
-    <flow id="f_L_O" type="carro" route="L_O" begin="0" end="600" probability="0.055556" departLane="best" departSpeed="max"/>
-    <flow id="f_O_L" type="carro" route="O_L" begin="0" end="600" probability="0.055556" departLane="best" departSpeed="max"/>
-
+<routes>
+<vType id="carro" accel="1.0" decel="4.5" sigma="0.5" length="5.0" maxSpeed="25.0"/>
+<route id="N_S" edges="norte_centro centro_sul"/>
+<flow id="f_N_S" type="carro" route="N_S" begin="0" end="600" period="exp(0.11111111)"/>
+<route id="S_N" edges="sul_centro centro_norte"/>
+<flow id="f_S_N" type="carro" route="S_N" begin="0" end="600" period="exp(0.11111111)"/>
+<route id="L_O" edges="leste_centro centro_oeste"/>
+<flow id="f_L_O" type="carro" route="L_O" begin="0" end="600" period="exp(0.05555556)"/>
+<route id="O_L" edges="oeste_centro centro_leste"/>
+<flow id="f_O_L" type="carro" route="O_L" begin="0" end="600" period="exp(0.05555556)"/>
 </routes>

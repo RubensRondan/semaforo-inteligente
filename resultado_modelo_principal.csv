@@ -1,0 +1,2 @@
+﻿cenario,semente,modelo,registros_treinamento,veiculos_norte_sul,veiculos_sul_norte,veiculos_leste_oeste,veiculos_oeste_leste,verde_norte_leste_escolhido,verde_sul_oeste_escolhido,espera_media_prevista_s,combinacoes_avaliadas,veiculos_inseridos,veiculos_chegaram,espera_total_s,espera_media_real_s,tempo_final_s,aplicacoes_de_fase,simulacao_valida
+moderado_norte_prioritario,42,modelo_ia_otimizador.joblib,256,22,6,6,6,20,10,8.5751,16,40,40,277.0,6.925,139.0,8,True

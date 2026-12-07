@@ -1,0 +1,7 @@
+﻿timestamp_execucao,tempo_final_s,veiculos_inseridos,veiculos_chegaram,veiculos_pendentes,espera_total_s,espera_media_real_s,fila_media_veiculos,tempo_viagem_medio_s,veiculos_com_tempo_viagem_medido,cenario,controlador,semente,verde_norte_leste_s,verde_sul_oeste_s,aplicacoes_de_tempo_verde
+2026-12-04T15:17:43,5400.0,1858,1849,9,39931.0,21.4914,7.3946,52.1163,1849,D_dia_tipico,Fixo,42,42.0,42.0,115
+2026-12-04T15:19:43,5400.0,1838,1832,6,38462.0,20.926,7.1226,51.2757,1832,D_dia_tipico,Fixo,101,42.0,42.0,115
+2026-12-04T15:19:55,5400.0,1829,1817,12,39092.0,21.3734,7.2393,52.0963,1817,D_dia_tipico,Fixo,202,42.0,42.0,115
+2026-12-04T15:20:07,5400.0,1817,1808,9,38993.0,21.4601,7.2209,52.2024,1808,D_dia_tipico,Fixo,303,42.0,42.0,115
+2026-12-04T15:20:19,5400.0,1800,1785,15,37852.0,21.0289,7.0096,51.6078,1785,D_dia_tipico,Fixo,404,42.0,42.0,115
+2026-12-04T15:20:31,5400.0,1881,1873,8,38645.0,20.5449,7.1565,51.0577,1873,D_dia_tipico,Fixo,505,42.0,42.0,115

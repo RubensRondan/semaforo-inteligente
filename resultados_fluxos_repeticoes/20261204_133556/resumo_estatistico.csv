@@ -1,0 +1,4 @@
+﻿cenario,repeticoes_executadas,repeticoes_validas,repeticoes_invalidas,media_veiculos_inseridos,desvio_veiculos_inseridos,media_veiculos_concluidos,desvio_veiculos_concluidos,media_espera_s,desvio_espera_s,media_tempo_viagem_s,desvio_tempo_viagem_s,media_ativos_ao_final
+A_baixo,5,0,5,,,,,,,,,
+B_medio,5,0,5,,,,,,,,,
+C_alto,5,0,5,,,,,,,,,

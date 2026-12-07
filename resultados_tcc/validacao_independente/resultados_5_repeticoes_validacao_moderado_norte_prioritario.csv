@@ -1,0 +1,6 @@
+﻿cenario,semente,modelo,registros_treinamento,veiculos_norte_sul,veiculos_sul_norte,veiculos_leste_oeste,veiculos_oeste_leste,verde_norte_leste_escolhido,verde_sul_oeste_escolhido,espera_media_prevista_s,combinacoes_avaliadas,veiculos_inseridos,veiculos_chegaram,espera_total_s,espera_media_real_s,tempo_final_s,aplicacoes_de_fase,simulacao_valida
+moderado_norte_prioritario,101,modelo_validacao_moderado_norte_prioritario.joblib,240,22,6,6,6,20,10,10.3371,16,40,40,304.0,7.6,139.0,8,True
+moderado_norte_prioritario,202,modelo_validacao_moderado_norte_prioritario.joblib,240,22,6,6,6,20,10,10.3371,16,40,40,294.0,7.35,140.0,8,True
+moderado_norte_prioritario,303,modelo_validacao_moderado_norte_prioritario.joblib,240,22,6,6,6,20,10,10.3371,16,40,40,272.0,6.8,137.0,7,True
+moderado_norte_prioritario,404,modelo_validacao_moderado_norte_prioritario.joblib,240,22,6,6,6,20,10,10.3371,16,40,40,289.0,7.225,138.0,7,True
+moderado_norte_prioritario,505,modelo_validacao_moderado_norte_prioritario.joblib,240,22,6,6,6,20,10,10.3371,16,40,40,251.0,6.275,137.0,7,True
